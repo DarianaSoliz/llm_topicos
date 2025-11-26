@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+logs/
+temp_images/
+facebook_token.json
+node_modules/
