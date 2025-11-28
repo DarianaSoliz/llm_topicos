@@ -1,0 +1,272 @@
+<! DOCTYPE html>
+    <html lang="es">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Política de Privacidad - TikTok Publisher</title>
+        <style>
+            body {
+                font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+                line-height: 1.6;
+                max-width: 800px;
+                margin: 0 auto;
+                padding: 20px;
+                color: #333;
+            }
+
+            h1 {
+                color: #000;
+                border-bottom: 3px solid #25f4ee;
+                padding-bottom: 10px;
+            }
+
+            h2 {
+                color: #25f4ee;
+                margin-top: 30px;
+            }
+
+            .date {
+                color: #666;
+                font-style: italic;
+            }
+
+            .section {
+                margin: 20px 0;
+            }
+
+            table {
+                width: 100%;
+                border-collapse: collapse;
+                margin: 20px 0;
+            }
+
+            th,
+            td {
+                border: 1px solid #ddd;
+                padding: 12px;
+                text-align: left;
+            }
+
+            th {
+                background-color: #f8f9fa;
+                font-weight: bold;
+            }
+
+            .highlight {
+                background-color: #fff3cd;
+                padding: 15px;
+                border-left: 4px solid #ffc107;
+                margin: 20px 0;
+            }
+
+            a {
+                color: #25f4ee;
+                text-decoration: none;
+            }
+
+            a:hover {
+                text-decoration: underline;
+            }
+        </style>
+    </head>
+
+    <body>
+        <h1>🔒 Política de Privacidad</h1>
+        <p class="date">Última actualización: <strong>{{ fecha_actual }}</strong></p>
+
+        <div class="section">
+            <h2>1. Introducción</h2>
+            <p>
+                En <strong>{{ app_name }}</strong>, nos tomamos muy en serio la privacidad de nuestros usuarios.
+                Esta Política de Privacidad explica qué datos recopilamos, cómo los usamos y sus derechos.
+            </p>
+        </div>
+
+        <div class="section">
+            <h2>2. Información que Recopilamos</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Tipo de Dato</th>
+                        <th>Descripción</th>
+                        <th>Propósito</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Token de Acceso de TikTok</strong></td>
+                        <td>Token OAuth proporcionado por TikTok</td>
+                        <td>Publicar videos en su cuenta de TikTok</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Open ID de TikTok</strong></td>
+                        <td>Identificador único de su cuenta</td>
+                        <td>Asociar publicaciones con su cuenta</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Videos subidos</strong></td>
+                        <td>Archivos de video MP4</td>
+                        <td>Procesar y publicar en TikTok</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Metadatos de publicación</strong></td>
+                        <td>Títulos, descripciones, configuración de privacidad</td>
+                        <td>Configurar la publicación según sus preferencias</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Logs del sistema</strong></td>
+                        <td>Registros de uso de la API</td>
+                        <td>Depuración y mejora del servicio</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="section">
+            <h2>3. Cómo Usamos Su Información</h2>
+            <p>Utilizamos los datos recopilados exclusivamente para:</p>
+            <ul>
+                <li>✅ Publicar videos en TikTok en su nombre</li>
+                <li>✅ Monitorear el estado de las publicaciones</li>
+                <li>✅ Mejorar la funcionalidad de la Aplicación</li>
+                <li>✅ Proporcionar soporte técnico</li>
+            </ul>
+
+            <div class="highlight">
+                <strong>⚠️ Importante:</strong> NO vendemos, compartimos ni alquilamos sus datos personales a terceros.
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>4. Almacenamiento de Datos</h2>
+            <p><strong>Tokens de Acceso:</strong></p>
+            <ul>
+                <li>Se almacenan de forma segura en variables de entorno</li>
+                <li>Se cifran en tránsito (HTTPS)</li>
+                <li>No se comparten con terceros</li>
+            </ul>
+
+            <p><strong>Videos:</strong></p>
+            <ul>
+                <li>Se almacenan temporalmente en el servidor</li>
+                <li>Se eliminan automáticamente después de la publicación</li>
+                <li>No se conservan copias permanentes</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>5. Compartir Datos con TikTok</h2>
+            <p>
+                Al usar esta Aplicación, usted autoriza que compartamos datos con TikTok según lo requerido por su
+                <a href="https://developers.tiktok.com/doc/privacy-policy" target="_blank">Política de Privacidad de la
+                    API</a>.
+            </p>
+            <p>Los datos compartidos con TikTok incluyen:</p>
+            <ul>
+                <li>Videos que usted sube para publicación</li>
+                <li>Metadatos de publicación (título, privacidad, etc.)</li>
+                <li>Su Open ID para asociar el contenido a su cuenta</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>6. Sus Derechos</h2>
+            <p>Usted tiene derecho a:</p>
+            <ul>
+                <li><strong>Acceso:</strong> Solicitar qué datos tenemos sobre usted</li>
+                <li><strong>Corrección:</strong> Solicitar la corrección de datos incorrectos</li>
+                <li><strong>Eliminación:</strong> Solicitar la eliminación de sus datos</li>
+                <li><strong>Revocación:</strong> Revocar el acceso de la Aplicación en cualquier momento desde TikTok
+                </li>
+            </ul>
+
+            <p>Para ejercer estos derechos, contacte: <a href="mailto:{{ email_contacto }}">{{ email_contacto }}</a></p>
+        </div>
+
+        <div class="section">
+            <h2>7. Seguridad</h2>
+            <p>Implementamos medidas de seguridad para proteger sus datos:</p>
+            <ul>
+                <li>🔒 Cifrado HTTPS en todas las comunicaciones</li>
+                <li>🔒 Tokens almacenados en variables de entorno (no en código)</li>
+                <li>🔒 Acceso restringido a datos sensibles</li>
+                <li>🔒 Logs sanitizados (sin exponer tokens completos)</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>8. Retención de Datos</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Tipo de Dato</th>
+                        <th>Tiempo de Retención</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Tokens de acceso</td>
+                        <td>Hasta que revoque el acceso</td>
+                    </tr>
+                    <tr>
+                        <td>Videos temporales</td>
+                        <td>24 horas máximo</td>
+                    </tr>
+                    <tr>
+                        <td>Logs del sistema</td>
+                        <td>30 días</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="section">
+            <h2>9. Cookies y Tecnologías de Seguimiento</h2>
+            <p>
+                Esta Aplicación <strong>NO utiliza cookies de seguimiento</strong>. Solo usamos sesiones temporales para
+                el flujo OAuth.
+            </p>
+        </div>
+
+        <div class="section">
+            <h2>10. Cambios a esta Política</h2>
+            <p>
+                Nos reservamos el derecho de actualizar esta Política de Privacidad. Los cambios se notificarán
+                actualizando la fecha en la parte superior de esta página.
+            </p>
+        </div>
+
+        <div class="section">
+            <h2>11. Cumplimiento Legal</h2>
+            <p>Esta Aplicación cumple con:</p>
+            <ul>
+                <li>🇪🇺 GDPR (Reglamento General de Protección de Datos)</li>
+                <li>🇺🇸 CCPA (California Consumer Privacy Act)</li>
+                <li>📱 TikTok API Terms of Service</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>12. Contacto</h2>
+            <p>
+                Para preguntas sobre esta Política de Privacidad:
+            </p>
+            <p>
+                <strong>Email:</strong> <a href="mailto:{{ email_contacto }}">{{ email_contacto }}</a><br>
+                <strong>Responsable de Datos:</strong> {{ responsable_datos }}
+            </p>
+        </div>
+
+        <hr style="margin: 40px 0; border: none; border-top: 1px solid #ddd;">
+
+        <p style="text-align: center; color: #666; font-size: 14px;">
+            © {{ año_actual }} {{ app_name }}. Todos los derechos reservados.
+            <br>
+            <a href="/terms">Términos de Servicio</a> |
+            <a href="/">Volver al inicio</a>
+        </p>
+    </body>
+
+    </html>

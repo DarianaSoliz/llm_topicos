@@ -1,0 +1,13 @@
+.env
+.env.example
+__pycache__/
+.pytest_cache/
+.vevn/
+facebook_token.json
+node_modules/
+venv/
+temp_images/
+examples/
+.pytest_cache/
+facebook_token.json
+alembic.ini
